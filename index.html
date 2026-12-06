@@ -378,8 +378,7 @@ function renderAdmin(appEl) {
     list.querySelectorAll('.linkU').forEach(b => {
       b.onclick = () => {
         navigator.clipboard?.writeText(linkFor(b.dataset.id)).catch(() => {});
-        alert('Link copied:
-' + linkFor(b.dataset.id));
+        alert('Link copied:\n' + linkFor(b.dataset.id));
       };
     });
   });
